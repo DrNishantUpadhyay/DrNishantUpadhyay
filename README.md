@@ -1,11 +1,3 @@
-That is perfectly fine. Since you are in the **"building phase,"** your GitHub profile should act as a **professional roadmap**.
-
-Microsoft and other tech giants don't just hire for what you've *already* done; they hire for **potential, trajectory, and systematic learning.** If your repositories are empty right now, we will frame your profile as an "Engineer in Development" who is focused on core principles.
-
-Here is a version that looks professional and "ready for growth," even if your code isn't public yet.
-
----
-
 # Nishant Upadhyay | AI & Machine Learning Engineer
 
 **Specializing in Neural Networks, NLP, and Python Systems**
